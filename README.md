@@ -12,6 +12,10 @@ The current answer is narrow:
 
 D1 does not propose a new distributed schedule. It isolates activation lifecycle policy inside a fixed pipeline partition/schedule.
 
+## Want to reproduce this?
+
+See [docs/RUNBOOK.md](docs/RUNBOOK.md) for the test commands, CPU smoke checks, and the ordered GPU artifact refresh queue.
+
 ## Headline result
 
 <picture>
