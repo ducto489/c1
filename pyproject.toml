@@ -1,0 +1,37 @@
+[project]
+name = "d1-activation-policy"
+version = "0.1.0"
+description = "Pilot for per-submodule activation save/recompute/offload policy in transformer training."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.10.0",
+  "pandas>=2.3.0",
+  "torch==2.5.1",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/d1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+markers = [
+  "cuda: requires CUDA-capable GPUs",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu121" }
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true

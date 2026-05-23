@@ -1,0 +1,46 @@
+# Python caches and test output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# Virtual environments and local package state
+.venv/
+venv/
+env/
+.env
+.env.*
+*.egg-info/
+build/
+dist/
+
+# Local tool and editor state
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.agents/
+.codex/
+
+# Generated benchmark outputs
+results/*
+!results/.gitkeep
+results.pre-offload/*
+!results.pre-offload/.gitkeep
+
+# Nsight / profiling artifacts
+*.nsys-rep
+*.qdstrm
+results/**/*.sqlite
+
+# Model and tensor checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
